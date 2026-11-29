@@ -1,7 +1,13 @@
-# Daily Digest — 2026-11-28
+# Daily Digest — 2026-11-29
 
-_Quiet day — nothing on-mission surfaced._
+## Highlights
+
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · @abedelez · 953 pts · 358 karma
+
+## Discussion
+
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · @abedelez · 953 pts · 358 karma
 
 ---
 _Coverage: github 10 · hackernews 10_
-_Generated 2026-11-28T06:26:02+00:00 · Lodestar_
+_Generated 2026-11-29T06:26:50+00:00 · Lodestar_

@@ -1482,3 +1482,4 @@ https://arxiv.org/abs/2611.33513
 https://arxiv.org/abs/2611.33555
 https://github.com/openai/openai-python/releases/tag/v3.60.0
 https://techstackups.com/articles/google-workspace-ai-agents-mcp
+https://xinyadu.github.io/blog/claude-code-sabotage.html
