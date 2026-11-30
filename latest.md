@@ -1,13 +1,15 @@
-# Daily Digest — 2026-11-29
+# Daily Digest — 2026-11-30
 
 ## Highlights
 
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · @abedelez · 953 pts · 358 karma
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) · @bifftastic · 368 pts · 1021 karma
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · @nhatcher · 275 pts · 1116 karma
 
 ## Discussion
 
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · @abedelez · 953 pts · 358 karma
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · @nhatcher · 275 pts · 1116 karma
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) · @bifftastic · 368 pts · 1021 karma
 
 ---
 _Coverage: github 10 · hackernews 10_
-_Generated 2026-11-29T06:26:50+00:00 · Lodestar_
+_Generated 2026-11-30T06:37:54+00:00 · Lodestar_

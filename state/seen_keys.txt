@@ -1483,3 +1483,5 @@ https://arxiv.org/abs/2611.33555
 https://github.com/openai/openai-python/releases/tag/v3.60.0
 https://techstackups.com/articles/google-workspace-ai-agents-mcp
 https://xinyadu.github.io/blog/claude-code-sabotage.html
+https://twitter.com/AndrewCurran_/status/2127127873802911864
+https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
