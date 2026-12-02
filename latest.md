@@ -1,39 +1,39 @@
-# Daily Digest — 2026-12-01
+# Daily Digest — 2026-12-02
 
 ## Highlights
 
-- [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062) · @Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, Shiqin Hou, Yudi Xie, Siyu Huang, Xuhuan Shen, Eddy Chen, Lvmin Zhang, Anyi Rao
-- [After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner](https://arxiv.org/abs/2611.35069) · @Andrew Dougherty, Stefan Edelkamp
-- [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150) · @Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan
-- [A Preregistered Replication of TreeOPSD on Qwen3-4B](https://arxiv.org/abs/2611.35156) · @Stephen J. Ronan MD
-- [Alphabet-Sequence Analogical Reasoning Across Large Language Models](https://arxiv.org/abs/2611.35158) · @Ryan Long, Wenrui Xu, Keshab K. Parhi
+- [Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics](https://arxiv.org/abs/2612.00004) · @Wei Li, Wei Zhang, Bei-er Jia
+- [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) · @Minghao Chen, Youhao Huang, Ziquan Fang, Yunjun Gao
+- [From Internal Evidence to Behavioral Commitment in Embodied Skill Selection](https://arxiv.org/abs/2612.00018) · @Hanyu Wang, Vaishnav Tadiparthi, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari
+- [Relational State Memory: Remembering What Relationships Become](https://arxiv.org/abs/2612.00020) · @Xiangshuai Liao, Ying Li, Junyu Xuan, Zikai Song
+- [When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding](https://arxiv.org/abs/2612.00081) · @He Liang, Jingbo Wen, Yue Yang
 
 ## Papers
 
-- [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062) · @Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, Shiqin Hou, Yudi Xie, Siyu Huang, Xuhuan Shen, Eddy Chen, Lvmin Zhang, Anyi Rao
-- [After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner](https://arxiv.org/abs/2611.35069) · @Andrew Dougherty, Stefan Edelkamp
-- [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150) · @Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan
-- [A Preregistered Replication of TreeOPSD on Qwen3-4B](https://arxiv.org/abs/2611.35156) · @Stephen J. Ronan MD
-- [Alphabet-Sequence Analogical Reasoning Across Large Language Models](https://arxiv.org/abs/2611.35158) · @Ryan Long, Wenrui Xu, Keshab K. Parhi
-- [ForecastBench-Sim: Forecasting Simulated Worlds](https://arxiv.org/abs/2611.35160) · @Jaeho Lee, Nick Merrill, Fabio D Rocha, Ezra Karger
-- [Silicon Formalism: Rules, Standards, and Judge AI](https://arxiv.org/abs/2611.35183) · @Eric A. Posner, Shivam Saran
-- [Judge AI: A Case-Study of Large Language Models as Judges](https://arxiv.org/abs/2611.35187) · @Eric A. Posner, Shivam Saran
-- [From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions](https://arxiv.org/abs/2611.35233) · @Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany
-- [Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions](https://arxiv.org/abs/2611.35247) · @Oleksandr Klymenko
-- [Creativity and Hallucinations Share Mechanisms in LLMs](https://arxiv.org/abs/2611.35273) · @Neta Glazer, Hadas Orgad, Lenny Aharon, Ethan Fetaya
-- [Prompt Optimization Makes Reward Hacking Legible](https://arxiv.org/abs/2611.35282) · @Caleb Biddulph, Micah Carroll
+- [Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics](https://arxiv.org/abs/2612.00004) · @Wei Li, Wei Zhang, Bei-er Jia
+- [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) · @Minghao Chen, Youhao Huang, Ziquan Fang, Yunjun Gao
+- [From Internal Evidence to Behavioral Commitment in Embodied Skill Selection](https://arxiv.org/abs/2612.00018) · @Hanyu Wang, Vaishnav Tadiparthi, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari
+- [Relational State Memory: Remembering What Relationships Become](https://arxiv.org/abs/2612.00020) · @Xiangshuai Liao, Ying Li, Junyu Xuan, Zikai Song
+- [When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding](https://arxiv.org/abs/2612.00081) · @He Liang, Jingbo Wen, Yue Yang
+- [A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering](https://arxiv.org/abs/2612.00095) · @Mustafa \c{C}oban, H\"useyin Oktay Altun, Semih Yumusak
+- [Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?](https://arxiv.org/abs/2612.00126) · @Ryan Alweiss
+- [Scaling Proactive Compute: When Agents Anticipate the Task](https://arxiv.org/abs/2612.00191) · @Shayan Talaei, Gino Chiaranaipanich, Amirreza Zeinali, Amir Youssefi, Azalia Mirhoseini, Amin Saberi
+- [INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation](https://arxiv.org/abs/2612.00262) · @Tianran Hu (Christy), Ben Nguyen (Christy), Jimmy Feng (Christy), Daniel Yue Zhang (Christy),  Yuan (Christy),  Li (Christy), Vijay Kalmath (Christy), Veronica Chatrath (Christy),  Yuan (Christy),  Xue
+- [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323) · @Marzieh Mehdizadeh, Nathan Brown, Ricardo Castro Garcia
+- [SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs](https://arxiv.org/abs/2612.00337) · @Osamah Abduljalil, Hessah Alfurih, Waad Alhoshan
+- [Knowledge or Capability? Choosing the Model and Its Document as One Decision](https://arxiv.org/abs/2612.00339) · @Evan Chen, Kelly Wan, Christopher G. Brinton, Liang Wu
 
 ## Releases
 
-- [openai/openai-python v3.61.0](https://github.com/openai/openai-python/releases/tag/v3.61.0) · @openai-sdks[bot] · ★32288 · trusted
-- [anthropics/anthropic-sdk-python v2.15.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) · @anthropic-sdks-releaser[bot] · ★4130 · trusted
+- [langchain-ai/langgraph langgraph==1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) · @github-actions[bot] · ★45685 · trusted
+- [langchain-ai/langgraph langgraph-cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) · @github-actions[bot] · ★45685 · trusted
+- [openai/openai-python v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2) · @openai-sdks[bot] · ★32302 · trusted
+- [anthropics/anthropic-sdk-python v2.16.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) · @anthropic-sdks-releaser[bot] · ★4133 · trusted
 
 ## Discussion
 
-- [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) · @mariuz · 240 pts · 23995 karma
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · @nwcs · 513 pts · 556 karma
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · @Vxtzq · 400 pts · 195 karma
+- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) · @danvdb · 371 pts · 178 karma
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-01T06:38:50+00:00 · Lodestar_
+_Generated 2026-12-02T06:37:16+00:00 · Lodestar_
