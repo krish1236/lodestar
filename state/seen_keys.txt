@@ -1519,3 +1519,17 @@ https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45
 https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0
 https://github.com/openai/openai-python/releases/tag/v3.62.2
 https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+https://arxiv.org/abs/2612.02471
+https://arxiv.org/abs/2612.02538
+https://arxiv.org/abs/2612.02543
+https://arxiv.org/abs/2612.02621
+https://arxiv.org/abs/2612.02704
+https://arxiv.org/abs/2612.02712
+https://arxiv.org/abs/2612.02720
+https://arxiv.org/abs/2612.02741
+https://arxiv.org/abs/2612.02743
+https://arxiv.org/abs/2612.02758
+https://arxiv.org/abs/2612.02770
+https://arxiv.org/abs/2612.02810
+https://github.com/openai/openai-python/releases/tag/v3.63.0
+https://www.dwarkesh.com/p/no-internal-external-gap
