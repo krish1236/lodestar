@@ -1,52 +1,52 @@
 {
   "by_source": {
-    "arxiv": 1006,
-    "github": 283,
+    "arxiv": 1018,
+    "github": 287,
     "hackernews": 221
   },
-  "last_run_id": "2026-12-03",
-  "runs": 142,
+  "last_run_id": "2026-12-04",
+  "runs": 143,
   "topics": {
     "agent": {
       "disliked": 0,
       "liked": 0,
-      "shown": 496,
+      "shown": 505,
       "weight": 0.5
     },
     "agentic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 129,
+      "shown": 130,
       "weight": 0.5
     },
     "alignment": {
       "disliked": 0,
       "liked": 0,
-      "shown": 65,
+      "shown": 67,
       "weight": 0.5
     },
     "anthropic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 86,
+      "shown": 89,
       "weight": 0.5
     },
     "assistant": {
       "disliked": 0,
       "liked": 0,
-      "shown": 37,
+      "shown": 40,
       "weight": 0.5
     },
     "autonomous": {
       "disliked": 0,
       "liked": 0,
-      "shown": 92,
+      "shown": 94,
       "weight": 0.5
     },
     "benchmark": {
       "disliked": 0,
       "liked": 0,
-      "shown": 342,
+      "shown": 344,
       "weight": 0.5
     },
     "chain-of-thought": {
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 85,
+      "shown": 87,
       "weight": 0.5
     },
     "context window": {
@@ -82,13 +82,13 @@
     "embedding": {
       "disliked": 0,
       "liked": 0,
-      "shown": 42,
+      "shown": 43,
       "weight": 0.5
     },
     "eval": {
       "disliked": 0,
       "liked": 0,
-      "shown": 532,
+      "shown": 538,
       "weight": 0.5
     },
     "fine-tun": {
@@ -100,7 +100,7 @@
     "foundation model": {
       "disliked": 0,
       "liked": 0,
-      "shown": 23,
+      "shown": 24,
       "weight": 0.5
     },
     "function calling": {
@@ -112,7 +112,7 @@
     "gemini": {
       "disliked": 0,
       "liked": 0,
-      "shown": 38,
+      "shown": 39,
       "weight": 0.5
     },
     "gpt": {
@@ -136,7 +136,7 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 167,
+      "shown": 170,
       "weight": 0.5
     },
     "langgraph": {
@@ -148,25 +148,25 @@
     "language model": {
       "disliked": 0,
       "liked": 0,
-      "shown": 339,
+      "shown": 341,
       "weight": 0.5
     },
     "llm": {
       "disliked": 0,
       "liked": 0,
-      "shown": 404,
+      "shown": 408,
       "weight": 0.5
     },
     "mcp": {
       "disliked": 0,
       "liked": 0,
-      "shown": 29,
+      "shown": 30,
       "weight": 0.5
     },
     "memory": {
       "disliked": 0,
       "liked": 0,
-      "shown": 119,
+      "shown": 121,
       "weight": 0.5
     },
     "mistral": {
@@ -184,13 +184,13 @@
     "multi-agent": {
       "disliked": 0,
       "liked": 0,
-      "shown": 76,
+      "shown": 77,
       "weight": 0.5
     },
     "openai": {
       "disliked": 0,
       "liked": 0,
-      "shown": 117,
+      "shown": 119,
       "weight": 0.5
     },
     "orchestrat": {
@@ -202,7 +202,7 @@
     "prompt": {
       "disliked": 0,
       "liked": 0,
-      "shown": 158,
+      "shown": 162,
       "weight": 0.5
     },
     "quantization": {
@@ -214,25 +214,25 @@
     "rag": {
       "disliked": 0,
       "liked": 0,
-      "shown": 251,
+      "shown": 254,
       "weight": 0.5
     },
     "reasoning": {
       "disliked": 0,
       "liked": 0,
-      "shown": 234,
+      "shown": 236,
       "weight": 0.5
     },
     "retrieval": {
       "disliked": 0,
       "liked": 0,
-      "shown": 89,
+      "shown": 91,
       "weight": 0.5
     },
     "semantic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 91,
+      "shown": 92,
       "weight": 0.5
     },
     "tool use": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
