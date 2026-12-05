@@ -2,10 +2,10 @@
   "by_source": {
     "arxiv": 1018,
     "github": 287,
-    "hackernews": 221
+    "hackernews": 223
   },
-  "last_run_id": "2026-12-04",
-  "runs": 143,
+  "last_run_id": "2026-12-05",
+  "runs": 144,
   "topics": {
     "agent": {
       "disliked": 0,
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 87,
+      "shown": 88,
       "weight": 0.5
     },
     "context window": {
@@ -190,7 +190,7 @@
     "openai": {
       "disliked": 0,
       "liked": 0,
-      "shown": 119,
+      "shown": 120,
       "weight": 0.5
     },
     "orchestrat": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

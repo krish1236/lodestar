@@ -1667,3 +1667,6 @@
 {"external_id": "langchain-ai/langchain@langchain-anthropic==1.8.0", "rank_score": 0.9, "run_id": "2026-12-04", "source": "github", "topics": ["claude", "anthropic", "langchain", "prompt"], "ts": "2026-12-04T06:28:08+00:00", "type": "item_shown", "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0"}
 {"external_id": "anthropics/anthropic-sdk-python@v2.17.0", "rank_score": 0.8761655128259789, "run_id": "2026-12-04", "source": "github", "topics": ["anthropic"], "ts": "2026-12-04T06:28:08+00:00", "type": "item_shown", "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0"}
 {"errors": 0, "fetched": 35, "run_id": "2026-12-04", "surfaced": 16, "ts": "2026-12-04T06:28:08+00:00", "type": "run_completed"}
+{"external_id": "50768834", "rank_score": 0.6013086842954906, "run_id": "2026-12-05", "source": "hackernews", "topics": ["openai"], "ts": "2026-12-05T06:26:19+00:00", "type": "item_shown", "url": "https://echo.ls/dots-cwc/"}
+{"external_id": "50764475", "rank_score": 0.65, "run_id": "2026-12-05", "source": "hackernews", "topics": ["claude"], "ts": "2026-12-05T06:26:19+00:00", "type": "item_shown", "url": "https://spectrum.ieee.org/anthropic-ipo-security"}
+{"errors": 12, "fetched": 10, "run_id": "2026-12-05", "surfaced": 2, "ts": "2026-12-05T06:26:19+00:00", "type": "run_completed"}
