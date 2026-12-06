@@ -1551,3 +1551,11 @@ https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D
 https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0
 https://echo.ls/dots-cwc
 https://spectrum.ieee.org/anthropic-ipo-security
+https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1
+https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7
+https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1
+https://github.com/openai/openai-python/releases/tag/v3.65.0
+https://www.anthropic.com/news/joint-statement-cryptography
+https://mistral.ai/products/vibe
+https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+https://oleksgorpynich.com/blog/claude-drone

@@ -1,39 +1,27 @@
-# Daily Digest — 2026-12-05
+# Daily Digest — 2026-12-06
 
 ## Highlights
 
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · @maplet · 421 pts · 314 karma
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) · @speckx · 340 pts · 68828 karma
+- [langchain-ai/langchain langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1) · @github-actions[bot] · ★150439 · trusted
+- [langchain-ai/langchain langchain-openai==1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7) · @github-actions[bot] · ★150439 · trusted
+- [langchain-ai/langchain langchain-core==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1) · @github-actions[bot] · ★150439 · trusted
+- [openai/openai-python v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0) · @openai-sdks[bot] · ★32317 · trusted
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · @aghuang · 1039 pts · 966 karma · trusted
+
+## Releases
+
+- [langchain-ai/langchain langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1) · @github-actions[bot] · ★150439 · trusted
+- [langchain-ai/langchain langchain-openai==1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7) · @github-actions[bot] · ★150439 · trusted
+- [langchain-ai/langchain langchain-core==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1) · @github-actions[bot] · ★150439 · trusted
+- [openai/openai-python v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0) · @openai-sdks[bot] · ★32317 · trusted
 
 ## Discussion
 
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) · @speckx · 340 pts · 68828 karma
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · @maplet · 421 pts · 314 karma
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) · @doener · 371 pts · 88632 karma · trusted
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · @aghuang · 1039 pts · 966 karma · trusted
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · @tosh · 229 pts · 191128 karma
+- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) · @oleksg · 132 pts · 60 karma
 
 ---
-_Coverage: hackernews 10_
-> ⚠️ source `github` unavailable: langchain-ai/langgraph: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: langchain-ai/langchain: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langchain/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: anthropics/anthropic-sdk-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: openai/openai-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/openai/openai-python/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: modelcontextprotocol/python-sdk: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: vllm-project/vllm: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/vllm-project/vllm/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: langchain-ai/langgraph: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: langchain-ai/langchain: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langchain/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: anthropics/anthropic-sdk-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: openai/openai-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/openai/openai-python/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: modelcontextprotocol/python-sdk: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-> ⚠️ source `github` unavailable: vllm-project/vllm: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/vllm-project/vllm/releases?per_page=3'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-_Generated 2026-12-05T06:26:19+00:00 · Lodestar_
+_Coverage: github 10 · hackernews 10_
+_Generated 2026-12-06T06:26:20+00:00 · Lodestar_
