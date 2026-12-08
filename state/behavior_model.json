@@ -1,16 +1,16 @@
 {
   "by_source": {
-    "arxiv": 1030,
-    "github": 292,
+    "arxiv": 1032,
+    "github": 296,
     "hackernews": 230
   },
-  "last_run_id": "2026-12-07",
-  "runs": 146,
+  "last_run_id": "2026-12-08",
+  "runs": 147,
   "topics": {
     "agent": {
       "disliked": 0,
       "liked": 0,
-      "shown": 515,
+      "shown": 516,
       "weight": 0.5
     },
     "agentic": {
@@ -28,7 +28,7 @@
     "anthropic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 91,
+      "shown": 92,
       "weight": 0.5
     },
     "assistant": {
@@ -88,7 +88,7 @@
     "eval": {
       "disliked": 0,
       "liked": 0,
-      "shown": 544,
+      "shown": 546,
       "weight": 0.5
     },
     "fine-tun": {
@@ -112,13 +112,13 @@
     "gemini": {
       "disliked": 0,
       "liked": 0,
-      "shown": 39,
+      "shown": 40,
       "weight": 0.5
     },
     "gpt": {
       "disliked": 0,
       "liked": 0,
-      "shown": 124,
+      "shown": 126,
       "weight": 0.5
     },
     "hallucinat": {
@@ -136,25 +136,25 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 174,
+      "shown": 176,
       "weight": 0.5
     },
     "langgraph": {
       "disliked": 0,
       "liked": 0,
-      "shown": 61,
+      "shown": 62,
       "weight": 0.5
     },
     "language model": {
       "disliked": 0,
       "liked": 0,
-      "shown": 346,
+      "shown": 348,
       "weight": 0.5
     },
     "llm": {
       "disliked": 0,
       "liked": 0,
-      "shown": 415,
+      "shown": 416,
       "weight": 0.5
     },
     "mcp": {
@@ -172,7 +172,7 @@
     "mistral": {
       "disliked": 0,
       "liked": 0,
-      "shown": 12,
+      "shown": 13,
       "weight": 0.5
     },
     "model context protocol": {
@@ -190,7 +190,7 @@
     "openai": {
       "disliked": 0,
       "liked": 0,
-      "shown": 123,
+      "shown": 125,
       "weight": 0.5
     },
     "orchestrat": {
@@ -226,13 +226,13 @@
     "retrieval": {
       "disliked": 0,
       "liked": 0,
-      "shown": 93,
+      "shown": 94,
       "weight": 0.5
     },
     "semantic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 92,
+      "shown": 93,
       "weight": 0.5
     },
     "tool use": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }

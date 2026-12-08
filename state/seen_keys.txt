@@ -1575,3 +1575,9 @@ https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2
 https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
 https://hy.tencent.ai/research/hymath
 https://twitter.com/game00dev/status/2129709935953076495
+https://arxiv.org/abs/2612.06494
+https://arxiv.org/abs/2612.06496
+https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0
+https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8
+https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0
+https://github.com/openai/openai-python/releases/tag/v3.66.0
