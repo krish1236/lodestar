@@ -1,0 +1,12 @@
+{
+  "by_source": {
+    "arxiv": 12,
+    "github": 4,
+    "hackernews": 2
+  },
+  "duration_seconds": 7.34,
+  "errors": [],
+  "fetched": 35,
+  "run_date": "2026-12-10",
+  "surfaced": 18
+}
