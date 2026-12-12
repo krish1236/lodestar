@@ -1,16 +1,16 @@
 {
   "by_source": {
-    "arxiv": 1068,
-    "github": 308,
-    "hackernews": 237
+    "arxiv": 1070,
+    "github": 314,
+    "hackernews": 241
   },
-  "last_run_id": "2026-12-11",
-  "runs": 150,
+  "last_run_id": "2026-12-12",
+  "runs": 151,
   "topics": {
     "agent": {
       "disliked": 0,
       "liked": 0,
-      "shown": 537,
+      "shown": 538,
       "weight": 0.5
     },
     "agentic": {
@@ -46,7 +46,7 @@
     "benchmark": {
       "disliked": 0,
       "liked": 0,
-      "shown": 361,
+      "shown": 362,
       "weight": 0.5
     },
     "chain-of-thought": {
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 98,
+      "shown": 100,
       "weight": 0.5
     },
     "context window": {
@@ -118,7 +118,7 @@
     "gpt": {
       "disliked": 0,
       "liked": 0,
-      "shown": 131,
+      "shown": 134,
       "weight": 0.5
     },
     "hallucinat": {
@@ -136,13 +136,13 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 186,
+      "shown": 191,
       "weight": 0.5
     },
     "langgraph": {
       "disliked": 0,
       "liked": 0,
-      "shown": 70,
+      "shown": 75,
       "weight": 0.5
     },
     "language model": {
@@ -154,7 +154,7 @@
     "llm": {
       "disliked": 0,
       "liked": 0,
-      "shown": 430,
+      "shown": 431,
       "weight": 0.5
     },
     "mcp": {
@@ -166,13 +166,13 @@
     "memory": {
       "disliked": 0,
       "liked": 0,
-      "shown": 128,
+      "shown": 129,
       "weight": 0.5
     },
     "mistral": {
       "disliked": 0,
       "liked": 0,
-      "shown": 13,
+      "shown": 14,
       "weight": 0.5
     },
     "model context protocol": {
@@ -190,7 +190,7 @@
     "openai": {
       "disliked": 0,
       "liked": 0,
-      "shown": 128,
+      "shown": 130,
       "weight": 0.5
     },
     "orchestrat": {
@@ -202,7 +202,7 @@
     "prompt": {
       "disliked": 0,
       "liked": 0,
-      "shown": 171,
+      "shown": 172,
       "weight": 0.5
     },
     "quantization": {
@@ -214,13 +214,13 @@
     "rag": {
       "disliked": 0,
       "liked": 0,
-      "shown": 269,
+      "shown": 271,
       "weight": 0.5
     },
     "reasoning": {
       "disliked": 0,
       "liked": 0,
-      "shown": 242,
+      "shown": 243,
       "weight": 0.5
     },
     "retrieval": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }

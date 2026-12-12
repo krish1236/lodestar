@@ -1,41 +1,34 @@
-# Daily Digest — 2026-12-11
+# Daily Digest — 2026-12-12
 
 ## Highlights
 
-- [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://arxiv.org/abs/2612.15599) · @Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas
-- [ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification](https://arxiv.org/abs/2612.15625) · @Aditya Ganesh Khedekar, Simon Fl\"ugel, Till Mossakowski
-- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · @Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu
-- [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697) · @Amadou Latyr Ngom, Tim Kraska
-- [AI Goes Mainstream: The Scaling Era and the Rise of Generative AI](https://arxiv.org/abs/2612.15820) · @Michael Wooldridge, Peter Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, Gina Neff, Peter Norvig, Raymond Perrault, Iyad Rahwan, Samantha Shorey, Toby Walsh, Luke Zettlemoyer
+- [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968) · @Hang Li, Yichi Zhang, Chenyang Zhu, Anoop Kumar, Daben Liu
+- [Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies](https://arxiv.org/abs/2612.15994) · @Cheng Arn David Goh (Department of Computer Science, University of Toronto)
+- [langchain-ai/langgraph langgraph==1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) · @github-actions[bot] · ★46212 · trusted
+- [langchain-ai/langgraph langgraph-sdk==0.4.17](https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17) · @github-actions[bot] · ★46212 · trusted
+- [langchain-ai/langchain langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9) · @github-actions[bot] · ★150681 · trusted
 
 ## Papers
 
-- [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://arxiv.org/abs/2612.15599) · @Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas
-- [ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification](https://arxiv.org/abs/2612.15625) · @Aditya Ganesh Khedekar, Simon Fl\"ugel, Till Mossakowski
-- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · @Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu
-- [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697) · @Amadou Latyr Ngom, Tim Kraska
-- [AI Goes Mainstream: The Scaling Era and the Rise of Generative AI](https://arxiv.org/abs/2612.15820) · @Michael Wooldridge, Peter Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, Gina Neff, Peter Norvig, Raymond Perrault, Iyad Rahwan, Samantha Shorey, Toby Walsh, Luke Zettlemoyer
-- [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](https://arxiv.org/abs/2612.15841) · @Saeid Rajabi, Chengmo Yang, Satwik Patnaik
-- [Personal Agent Market with Verification](https://arxiv.org/abs/2612.15861) · @Tong Zhang, Yijing Peng, Yun Peng, Tao Xie
-- [Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty](https://arxiv.org/abs/2612.15896) · @Zituo Li, Jianbin Sun, Guangzhou Chen, Qi Song, Kewei Yang, Aitor Soroa, Eneko Agirre
-- [Agentic Skill Attribution via Causal Graph Discovery](https://arxiv.org/abs/2612.15898) · @Yuzhu Mao, Liang Zhao
-- [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) · @Gandharv Mahajan
-- [From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation](https://arxiv.org/abs/2612.15929) · @Yue Zhang, Jingyi Guan, Fei Jia, Hangjun Xu, Yucheng Liu, Vinodh Kumar Sunkara, Parsa Saadatpanah, Vijay Pappu
-- [Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis](https://arxiv.org/abs/2612.15956) · @Zhizezhang Gao, Jiaqi Liu, Shiming Chen, Yingzhi Zhang, Mohammed Saqr, Ahmed Tlili, Jun Feng
+- [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968) · @Hang Li, Yichi Zhang, Chenyang Zhu, Anoop Kumar, Daben Liu
+- [Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies](https://arxiv.org/abs/2612.15994) · @Cheng Arn David Goh (Department of Computer Science, University of Toronto)
 
 ## Releases
 
-- [langchain-ai/langgraph langgraph-cli==0.5.1](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) · @github-actions[bot] · ★46147 · trusted
-- [langchain-ai/langgraph langgraph==1.3.2](https://github.com/langchain-ai/langgraph/releases/tag/1.3.2) · @github-actions[bot] · ★46147 · trusted
-- [langchain-ai/langchain langchain==1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) · @github-actions[bot] · ★150633 · trusted
-- [langchain-ai/langchain langchain-core==1.9.4](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4) · @github-actions[bot] · ★150633 · trusted
-- [anthropics/anthropic-sdk-python v2.20.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) · @anthropic-sdks-releaser[bot] · ★4157 · trusted
+- [langchain-ai/langgraph langgraph==1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) · @github-actions[bot] · ★46212 · trusted
+- [langchain-ai/langgraph langgraph-sdk==0.4.17](https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17) · @github-actions[bot] · ★46212 · trusted
+- [langchain-ai/langchain langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9) · @github-actions[bot] · ★150681 · trusted
+- [langchain-ai/langchain langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1) · @github-actions[bot] · ★150681 · trusted
+- [langchain-ai/langchain langchain-fireworks==1.8.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1) · @github-actions[bot] · ★150681 · trusted
+- [openai/openai-python v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0) · @openai-sdks[bot] · ★32348 · trusted
 
 ## Discussion
 
-- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) · @acossta · 480 pts · 3267 karma
-- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) · @gwehrli · 549 pts · 257 karma
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · @sfkgtbor · 1315 pts · 1038 karma · trusted
+- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) · @tosh · 419 pts · 191763 karma
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · @theorchid · 1927 pts · 2499 karma
+- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · @waximabbax · 360 pts · 485 karma
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-11T06:33:10+00:00 · Lodestar_
+_Generated 2026-12-12T06:30:44+00:00 · Lodestar_
