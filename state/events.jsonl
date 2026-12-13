@@ -1774,3 +1774,6 @@
 {"external_id": "50855390", "rank_score": 0.65, "run_id": "2026-12-12", "source": "hackernews", "topics": ["claude"], "ts": "2026-12-12T06:30:44+00:00", "type": "item_shown", "url": "https://twitter.com/jcenters/status/2131159012800626885"}
 {"external_id": "50859326", "rank_score": 0.6089454572437556, "run_id": "2026-12-12", "source": "hackernews", "topics": ["gpt", "claude"], "ts": "2026-12-12T06:30:44+00:00", "type": "item_shown", "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"}
 {"errors": 0, "fetched": 35, "run_id": "2026-12-12", "surfaced": 12, "ts": "2026-12-12T06:30:44+00:00", "type": "run_completed"}
+{"external_id": "50870672", "rank_score": 0.6082053894390452, "run_id": "2026-12-13", "source": "hackernews", "topics": ["openai"], "ts": "2026-12-13T06:30:21+00:00", "type": "item_shown", "url": "https://math.mit.edu/~drew/erh/"}
+{"external_id": "50867211", "rank_score": 0.5949872943129707, "run_id": "2026-12-13", "source": "hackernews", "topics": ["assistant"], "ts": "2026-12-13T06:30:21+00:00", "type": "item_shown", "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"}
+{"errors": 0, "fetched": 20, "run_id": "2026-12-13", "surfaced": 2, "ts": "2026-12-13T06:30:21+00:00", "type": "run_completed"}

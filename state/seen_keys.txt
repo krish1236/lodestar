@@ -1648,3 +1648,5 @@ https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
 https://openai.com/index/introducing-gpt-6-3-astra
 https://twitter.com/jcenters/status/2131159012800626885
 https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+https://math.mit.edu/~drew/erh
+https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2
