@@ -1662,3 +1662,12 @@ https://arxiv.org/abs/2612.17463
 https://arxiv.org/abs/2612.17495
 https://arxiv.org/abs/2612.17521
 https://arxiv.org/abs/2612.17588
+https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3
+https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0
+https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0
+https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10
+https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5
+https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0
+https://github.com/openai/openai-python/releases/tag/v3.69.1
+https://gemini.google/overview/agent
+https://simonwillison.net/2026/Dec/13/astra-is-a-beast
