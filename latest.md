@@ -1,39 +1,41 @@
-# Daily Digest — 2026-12-16
+# Daily Digest — 2026-12-17
 
 ## Highlights
 
-- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966) · @Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong
-- [SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969) · @Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig
-- [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981) · @Luyang Si, Dongsheng Ma, Zhixiong Han, Leyi Pan, Lijie Wen
-- [Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994) · @Huan Sun, Zhongyu Huang, Chaozhou Li, Zhekai Chen, Youbang Sun, ChaoChao Lu, Xia Hu
-- [Chain-of-Thought Reliance does not Guarantee Monitorability](https://arxiv.org/abs/2612.22997) · @Connor Dilgren, Sarah Wiegreffe
+- [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) · @Amal Alamri, Jiaming Cui
+- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) · @Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang
+- [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177) · @Nisarg Parikh, Andrew Lan
+- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) · @Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan
+- [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) · @Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu
 
 ## Papers
 
-- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966) · @Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong
-- [SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969) · @Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig
-- [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981) · @Luyang Si, Dongsheng Ma, Zhixiong Han, Leyi Pan, Lijie Wen
-- [Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994) · @Huan Sun, Zhongyu Huang, Chaozhou Li, Zhekai Chen, Youbang Sun, ChaoChao Lu, Xia Hu
-- [Chain-of-Thought Reliance does not Guarantee Monitorability](https://arxiv.org/abs/2612.22997) · @Connor Dilgren, Sarah Wiegreffe
-- [OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020) · @Hanyang Jiang, Changkun Guan, Miao Li, Danlin Li, Sikai Cheng, Pascal Van Hentenryck, Russell Bent
-- [Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning](https://arxiv.org/abs/2612.23041) · @Raza Imam, Dwarikanath Mahapatra, Mohammad Yaqub
-- [Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085) · @Deepak Babu Piskala
-- [Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer](https://arxiv.org/abs/2612.23123) · @Yitian Sun, Yuxiao Li
-- [Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](https://arxiv.org/abs/2612.23208) · @Zhaoyi Li, Chuhong Xu, Hang Xiao, Kainan Zhou, Lu Yi, Janet Sung, Gangzhen Qian
-- [Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions](https://arxiv.org/abs/2612.23274) · @Quentin Cohen-Solal
-- [Forecasting AI Adoption Across U.S. States](https://arxiv.org/abs/2612.23309) · @Khandker Sadia Rahman
+- [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) · @Amal Alamri, Jiaming Cui
+- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) · @Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang
+- [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177) · @Nisarg Parikh, Andrew Lan
+- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) · @Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan
+- [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) · @Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu
+- [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · @Junjie Zhou, Chenhua Wang, Kang Wang, Menglin Huang, Shiyou Chen
+- [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282) · @Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He
+- [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352) · @Bing Dai, Junlin Liu
+- [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](https://arxiv.org/abs/2612.25357) · @Thomas Paviot, Virginie Fortineau, Samir Lamouri
+- [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373) · @Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\'etan Marceau Caron, Hager Radi Abdelwahed
+- [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399) · @Luca W\"urker
+- [CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402) · @Marzieh Karimi, Mehran Safayani, Alireza Basiri
 
 ## Releases
 
-- [langchain-ai/langgraph langgraph-cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) · @github-actions[bot] · ★46376 · trusted
-- [openai/openai-python v3.70.0](https://github.com/openai/openai-python/releases/tag/v3.70.0) · @openai-sdks[bot] · ★32384 · trusted
+- [langchain-ai/langgraph langgraph==1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) · @github-actions[bot] · ★46422 · trusted
+- [langchain-ai/langgraph langgraph-checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) · @github-actions[bot] · ★46422 · trusted
+- [openai/openai-python v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) · @openai-sdks[bot] · ★32394 · trusted
+- [anthropics/anthropic-sdk-python v2.22.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) · @anthropic-sdks-releaser[bot] · ★4178 · trusted
 
 ## Discussion
 
-- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) · @technics256 · 388 pts · 2212 karma
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · @ravenical · 332 pts · 1611 karma
-- [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) · @jo3_l · 194 pts · 97 karma
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) · @frizlab · 461 pts · 6028 karma
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · @acossta · 673 pts · 3831 karma
+- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) · @alfanick · 481 pts · 1069 karma
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-16T06:24:51+00:00 · Lodestar_
+_Generated 2026-12-17T06:25:42+00:00 · Lodestar_
