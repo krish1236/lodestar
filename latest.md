@@ -1,41 +1,38 @@
-# Daily Digest — 2026-12-17
+# Daily Digest — 2026-12-18
 
 ## Highlights
 
-- [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) · @Amal Alamri, Jiaming Cui
-- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) · @Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang
-- [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177) · @Nisarg Parikh, Andrew Lan
-- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) · @Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan
-- [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) · @Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu
+- [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation](https://arxiv.org/abs/2612.27260) · @G. Niklas Nor\'en, Jos\'e Antonio Maza Larrea, Jim W. Barrett
+- [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) · @Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn
+- [From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320) · @Yuchen Ma (Jason), Yue Huang (Jason), Xiaoda Wang (Jason), Shuhang Lin (Jason), Taicheng Guo (Jason), Hai Wang (Jason), Hang Hua (Jason), Fangxu Yu (Jason), Jiefeng Chen (Jason), Yixin Liu (Jason), Kai Zhang (Jason), Haitian Zheng (Jason), Wei Xiong (Jason), Defu Cao (Jason), Yuli Lin (Jason), Yuetai Li (Jason), Paulo Salem (Jason), Romain Froger (Jason), Liangliang Cao (Jason), Swadheen Shukla (Jason), Prakhar Mehrotra (Jason), Daksh Vasistha (Jason), Carl Yang (Jason), Yue Zhao (Jason), Jie Chen (Jason), Enze Xie (Jason), Xin Chen (Jason),  Chien-Sheng (Jason),  Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao
+- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331) · @Arena Team, Anastasios N. Angelopoulos, Kai-Wei Chang, Wei-Lin Chiang, Sam Corbett-Davies, Evan Frick, Thu Le, Shawn Liu, Chen Peng, Rattana Pukdee, Ion Stoica, Lezhi Tan, Clayton Thorrez, Ryan J. Tibshirani, Aryan Vichare, Kunhe Yang, Wayne Zhang, Tijana Zrnic
+- [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408) · @Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu
 
 ## Papers
 
-- [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) · @Amal Alamri, Jiaming Cui
-- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160) · @Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang
-- [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177) · @Nisarg Parikh, Andrew Lan
-- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198) · @Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan
-- [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) · @Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu
-- [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · @Junjie Zhou, Chenhua Wang, Kang Wang, Menglin Huang, Shiyou Chen
-- [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282) · @Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He
-- [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352) · @Bing Dai, Junlin Liu
-- [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](https://arxiv.org/abs/2612.25357) · @Thomas Paviot, Virginie Fortineau, Samir Lamouri
-- [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373) · @Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\'etan Marceau Caron, Hager Radi Abdelwahed
-- [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399) · @Luca W\"urker
-- [CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402) · @Marzieh Karimi, Mehran Safayani, Alireza Basiri
+- [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation](https://arxiv.org/abs/2612.27260) · @G. Niklas Nor\'en, Jos\'e Antonio Maza Larrea, Jim W. Barrett
+- [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) · @Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn
+- [From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320) · @Yuchen Ma (Jason), Yue Huang (Jason), Xiaoda Wang (Jason), Shuhang Lin (Jason), Taicheng Guo (Jason), Hai Wang (Jason), Hang Hua (Jason), Fangxu Yu (Jason), Jiefeng Chen (Jason), Yixin Liu (Jason), Kai Zhang (Jason), Haitian Zheng (Jason), Wei Xiong (Jason), Defu Cao (Jason), Yuli Lin (Jason), Yuetai Li (Jason), Paulo Salem (Jason), Romain Froger (Jason), Liangliang Cao (Jason), Swadheen Shukla (Jason), Prakhar Mehrotra (Jason), Daksh Vasistha (Jason), Carl Yang (Jason), Yue Zhao (Jason), Jie Chen (Jason), Enze Xie (Jason), Xin Chen (Jason),  Chien-Sheng (Jason),  Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao
+- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331) · @Arena Team, Anastasios N. Angelopoulos, Kai-Wei Chang, Wei-Lin Chiang, Sam Corbett-Davies, Evan Frick, Thu Le, Shawn Liu, Chen Peng, Rattana Pukdee, Ion Stoica, Lezhi Tan, Clayton Thorrez, Ryan J. Tibshirani, Aryan Vichare, Kunhe Yang, Wayne Zhang, Tijana Zrnic
+- [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408) · @Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu
+- [Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework](https://arxiv.org/abs/2612.27429) · @Matthew L. Corbett
+- [The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation](https://arxiv.org/abs/2612.27533) · @Kourosh Shahnazari
+- [acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552) · @Pau Badia-i-Mompel, Severin Dicks, Tim Treis, Fabian J. Theis, Anshul Kundaje
+- [Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models](https://arxiv.org/abs/2612.27557) · @Eyal Weiss, Yulun Zhang, Philip Huang, He Jiang, Jiaoyang Li
+- [From Claims to Context: Holistic Information Verification Requires Contextual Signals](https://arxiv.org/abs/2612.27575) · @Emma Kondrup, Islam Eldifrawi, Tong Wu, Zachary Yang, Sebastian Sabry, Michael Bronstein, Jean-Francois Godbout, Reihaneh Rabbany, Shenyang Huang
+- [Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611) · @Daniel Agyei Asante, Yang Li
+- [MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization](https://arxiv.org/abs/2612.27619) · @Tianyang Huang (UC San Diego), Michael A. P. Warner (UC San Diego), John T. Hwang (UC San Diego)
 
 ## Releases
 
-- [langchain-ai/langgraph langgraph==1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) · @github-actions[bot] · ★46422 · trusted
-- [langchain-ai/langgraph langgraph-checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) · @github-actions[bot] · ★46422 · trusted
-- [openai/openai-python v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) · @openai-sdks[bot] · ★32394 · trusted
-- [anthropics/anthropic-sdk-python v2.22.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) · @anthropic-sdks-releaser[bot] · ★4178 · trusted
+- [langchain-ai/langchain langchain-openai==1.8.11](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11) · @github-actions[bot] · ★150926 · trusted
+- [openai/openai-python v3.73.0](https://github.com/openai/openai-python/releases/tag/v3.73.0) · @openai-sdks[bot] · ★32402 · trusted
 
 ## Discussion
 
-- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) · @frizlab · 461 pts · 6028 karma
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · @acossta · 673 pts · 3831 karma
-- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) · @alfanick · 481 pts · 1069 karma
+- [Claude Conjectures](https://www.anthropic.com/conjectures) · @acossta · 554 pts · 4099 karma · trusted
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · @terramex · 1188 pts · 3298 karma · trusted
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-17T06:25:42+00:00 · Lodestar_
+_Generated 2026-12-18T06:25:20+00:00 · Lodestar_
