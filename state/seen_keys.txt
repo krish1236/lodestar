@@ -1723,3 +1723,12 @@ https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8
 https://github.com/openai/openai-python/releases/tag/v3.73.0
 https://mistral.ai/news/mistral-5
 https://www.anthropic.com/conjectures
+https://github.com/langchain-ai/langgraph/releases/tag/1.3.5
+https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0
+https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2
+https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0
+https://github.com/openai/openai-python/releases/tag/v3.74.1
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
+https://github.com/anthropics/rattle
+https://openai.com/index/introducing-gpt-live-1-2
+https://modulovalue.com/blog/bugs-in-a-verified-parser

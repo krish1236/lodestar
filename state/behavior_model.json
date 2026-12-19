@@ -1,11 +1,11 @@
 {
   "by_source": {
     "arxiv": 1118,
-    "github": 329,
-    "hackernews": 253
+    "github": 334,
+    "hackernews": 257
   },
-  "last_run_id": "2026-12-18",
-  "runs": 157,
+  "last_run_id": "2026-12-19",
+  "runs": 158,
   "topics": {
     "agent": {
       "disliked": 0,
@@ -28,7 +28,7 @@
     "anthropic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 101,
+      "shown": 105,
       "weight": 0.5
     },
     "assistant": {
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 104,
+      "shown": 105,
       "weight": 0.5
     },
     "context window": {
@@ -112,13 +112,13 @@
     "gemini": {
       "disliked": 0,
       "liked": 0,
-      "shown": 47,
+      "shown": 48,
       "weight": 0.5
     },
     "gpt": {
       "disliked": 0,
       "liked": 0,
-      "shown": 138,
+      "shown": 139,
       "weight": 0.5
     },
     "hallucinat": {
@@ -136,13 +136,13 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 200,
+      "shown": 203,
       "weight": 0.5
     },
     "langgraph": {
       "disliked": 0,
       "liked": 0,
-      "shown": 80,
+      "shown": 82,
       "weight": 0.5
     },
     "language model": {
@@ -160,7 +160,7 @@
     "mcp": {
       "disliked": 0,
       "liked": 0,
-      "shown": 34,
+      "shown": 35,
       "weight": 0.5
     },
     "memory": {
@@ -190,7 +190,7 @@
     "openai": {
       "disliked": 0,
       "liked": 0,
-      "shown": 140,
+      "shown": 142,
       "weight": 0.5
     },
     "orchestrat": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
