@@ -1,28 +1,41 @@
-# Daily Digest — 2026-12-19
+# Daily Digest — 2026-12-20
 
 ## Highlights
 
-- [langchain-ai/langgraph langgraph==1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) · @github-actions[bot] · ★46499 · trusted
-- [langchain-ai/langgraph langgraph-prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) · @github-actions[bot] · ★46499 · trusted
-- [langchain-ai/langchain langchain-fireworks==1.8.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2) · @github-actions[bot] · ★150934 · trusted
-- [anthropics/anthropic-sdk-python v2.23.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) · @anthropic-sdks-releaser[bot] · ★4187 · trusted
-- [openai/openai-python v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1) · @openai-sdks[bot] · ★32409 · trusted
-
-## Releases
-
-- [langchain-ai/langgraph langgraph==1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) · @github-actions[bot] · ★46499 · trusted
-- [langchain-ai/langgraph langgraph-prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) · @github-actions[bot] · ★46499 · trusted
-- [langchain-ai/langchain langchain-fireworks==1.8.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2) · @github-actions[bot] · ★150934 · trusted
-- [openai/openai-python v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1) · @openai-sdks[bot] · ★32409 · trusted
-- [anthropics/anthropic-sdk-python v2.23.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) · @anthropic-sdks-releaser[bot] · ★4187 · trusted
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · @fauigerzigerk · 2257 pts · 17479 karma
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · @grej · 1809 pts · 6858 karma
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · @lukasschwab · 638 pts · 510 karma
 
 ## Discussion
 
-- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · @ilkkao · 424 pts · 1052 karma · trusted
-- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · @guybedo · 623 pts · 1573 karma
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) · @modulovalue · 401 pts · 358 karma
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · @_hmj · 655 pts · 298 karma
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · @fauigerzigerk · 2257 pts · 17479 karma
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · @grej · 1809 pts · 6858 karma
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · @lukasschwab · 638 pts · 510 karma
 
 ---
-_Coverage: github 10 · hackernews 10_
-_Generated 2026-12-19T06:23:11+00:00 · Lodestar_
+_Coverage: hackernews 10_
+> ⚠️ source `github` unavailable: langchain-ai/langgraph: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: langchain-ai/langchain: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langchain/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: anthropics/anthropic-sdk-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: openai/openai-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/openai/openai-python/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: modelcontextprotocol/python-sdk: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: vllm-project/vllm: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/vllm-project/vllm/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: langchain-ai/langgraph: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: langchain-ai/langchain: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/langchain-ai/langchain/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: anthropics/anthropic-sdk-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: openai/openai-python: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/openai/openai-python/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: modelcontextprotocol/python-sdk: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+> ⚠️ source `github` unavailable: vllm-project/vllm: Client error '403 rate limit exceeded' for url 'https://api.github.com/repos/vllm-project/vllm/releases?per_page=3'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+_Generated 2026-12-20T06:24:22+00:00 · Lodestar_

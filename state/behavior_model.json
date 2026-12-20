@@ -2,10 +2,10 @@
   "by_source": {
     "arxiv": 1118,
     "github": 334,
-    "hackernews": 257
+    "hackernews": 260
   },
-  "last_run_id": "2026-12-19",
-  "runs": 158,
+  "last_run_id": "2026-12-20",
+  "runs": 159,
   "topics": {
     "agent": {
       "disliked": 0,
@@ -28,7 +28,7 @@
     "anthropic": {
       "disliked": 0,
       "liked": 0,
-      "shown": 105,
+      "shown": 106,
       "weight": 0.5
     },
     "assistant": {
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 105,
+      "shown": 107,
       "weight": 0.5
     },
     "context window": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }

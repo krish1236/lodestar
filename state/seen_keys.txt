@@ -1732,3 +1732,6 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models/introduc
 https://github.com/anthropics/rattle
 https://openai.com/index/introducing-gpt-live-1-2
 https://modulovalue.com/blog/bugs-in-a-verified-parser
+https://twitter.com/mark_k/status/2134189805395120497
+https://github.com/the-shop/mitnc
+https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html

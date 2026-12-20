@@ -1865,3 +1865,7 @@
 {"external_id": "50953208", "rank_score": 0.8725621215095548, "run_id": "2026-12-19", "source": "hackernews", "topics": ["gpt"], "ts": "2026-12-19T06:23:11+00:00", "type": "item_shown", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}
 {"external_id": "50958822", "rank_score": 0.6036113210359441, "run_id": "2026-12-19", "source": "hackernews", "topics": ["anthropic"], "ts": "2026-12-19T06:23:11+00:00", "type": "item_shown", "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"}
 {"errors": 0, "fetched": 20, "run_id": "2026-12-19", "surfaced": 9, "ts": "2026-12-19T06:23:11+00:00", "type": "run_completed"}
+{"external_id": "50965083", "rank_score": 0.65, "run_id": "2026-12-20", "source": "hackernews", "topics": ["anthropic"], "ts": "2026-12-20T06:24:22+00:00", "type": "item_shown", "url": "https://twitter.com/mark_k/status/2134189805395120497"}
+{"external_id": "50966598", "rank_score": 0.65, "run_id": "2026-12-20", "source": "hackernews", "topics": ["claude"], "ts": "2026-12-20T06:24:22+00:00", "type": "item_shown", "url": "https://github.com/the-shop/mitnc"}
+{"external_id": "50971112", "rank_score": 0.6098288431335522, "run_id": "2026-12-20", "source": "hackernews", "topics": ["claude"], "ts": "2026-12-20T06:24:22+00:00", "type": "item_shown", "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"}
+{"errors": 12, "fetched": 10, "run_id": "2026-12-20", "surfaced": 3, "ts": "2026-12-20T06:24:22+00:00", "type": "run_completed"}
