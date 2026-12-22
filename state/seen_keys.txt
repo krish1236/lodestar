@@ -1753,3 +1753,11 @@ https://paul.koeck.dev/writeups/gemini-chat-titles
 https://danclark.org/blog/anthropic-verified-ai-guardrails
 https://twitter.com/hanoverr56/status/2134663585133412667
 https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1
+https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1
+https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3
+https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0
+https://commontraces.org
+https://openai.com/index/voyager
+https://mutable.cc/blog/deepseek-is-crushing-anthropic
+https://openai.com/index/gpt-ada-physics
