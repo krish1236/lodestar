@@ -1780,3 +1780,16 @@ https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0
 https://github.com/openai/openai-python/releases/tag/v3.76.1
 https://mistral.ai/news/mistral-discovery
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson
+https://arxiv.org/abs/2612.37768
+https://arxiv.org/abs/2612.37838
+https://arxiv.org/abs/2612.37840
+https://arxiv.org/abs/2612.37875
+https://arxiv.org/abs/2612.37879
+https://arxiv.org/abs/2612.37882
+https://arxiv.org/abs/2612.37899
+https://arxiv.org/abs/2612.37904
+https://arxiv.org/abs/2612.37911
+https://arxiv.org/abs/2612.37956
+https://arxiv.org/abs/2612.37982
+https://arxiv.org/abs/2612.38007
+https://devin.ai/blog/neon-vs-opus

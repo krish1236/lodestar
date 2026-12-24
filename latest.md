@@ -1,41 +1,32 @@
-# Daily Digest — 2026-12-23
+# Daily Digest — 2026-12-24
 
 ## Highlights
 
-- [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591) · @Timothy Wong
-- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695) · @Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh
-- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709) · @Alexandros Iosifidis
-- [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713) · @Josip Vrdoljak, Ivan Luksic, Domjan Baric
-- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728) · @Shuquan Wang, Erfan Pirmorad, Jack Ji
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) · @Jingyuan Cai, Balaji Padmanabhan
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838) · @Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano, Naman Bhalla, Aishvarya Vishvesh Singh, Manish Shukla, Mark E. Whiting
+- [The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840) · @Kemal Akman, Vanessa Schwarz
+- [MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875) · @Fahad Deshmukh, Lucy Weggler
+- [Rethinking Abstraction in AI](https://arxiv.org/abs/2612.37879) · @Filip Ilievski, Zeynep G. Saribatur, Claus-Christian Carbon, Robert L. Goldstone, Pascal Hitzler
 
 ## Papers
 
-- [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591) · @Timothy Wong
-- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695) · @Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh
-- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709) · @Alexandros Iosifidis
-- [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713) · @Josip Vrdoljak, Ivan Luksic, Domjan Baric
-- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728) · @Shuquan Wang, Erfan Pirmorad, Jack Ji
-- [Towards a Broad View on Meaningful Data Context for Agentic AI](https://arxiv.org/abs/2612.35735) · @Ralph Foorthuis
-- [Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection](https://arxiv.org/abs/2612.35740) · @Georgios Kritopoulos, Georgios Neofotistos, Georgios D. Barmparis, Giorgos P. Tsironis
-- [DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756) · @Chao Fei, Panos Kalnis
-- [TOBA Aksara: A Language Model Learns to Read Traditional Script](https://arxiv.org/abs/2612.35766) · @Kevin Siringoringo, Andhika Bernard Lumbantobing, Hokky Situngkir
-- [Counterfactual Ground Truth for Credit Assignment in Agent Trajectories](https://arxiv.org/abs/2612.35807) · @Michael Glass, Shankar Subramanian, Gaetano Rossiello, Kavitha Srinivas, Michael Katz
-- [FlipPy: Pythonic Probabilistic Programming](https://arxiv.org/abs/2612.35808) · @Mark K. Ho, Carlos G. Correa
-- [BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models](https://arxiv.org/abs/2612.35823) · @Mujie Liu, Falih Gozi Febrinanto, Xinyang Zhao, Tao Tang, Shuo Yu, Veeky Baths, Xin Zheng, Xiuzhen Zhang, Feng Xia
-
-## Releases
-
-- [langchain-ai/langgraph langgraph==1.3.6](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) · @github-actions[bot] · ★46671 · trusted
-- [langchain-ai/langgraph langgraph-checkpoint==4.4.2](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2) · @github-actions[bot] · ★46671 · trusted
-- [langchain-ai/langchain langchain-anthropic==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) · @github-actions[bot] · ★151115 · trusted
-- [openai/openai-python v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1) · @openai-sdks[bot] · ★32463 · trusted
-- [anthropics/anthropic-sdk-python v2.25.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) · @anthropic-sdks-releaser[bot] · ★4214 · trusted
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) · @Jingyuan Cai, Balaji Padmanabhan
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838) · @Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano, Naman Bhalla, Aishvarya Vishvesh Singh, Manish Shukla, Mark E. Whiting
+- [The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840) · @Kemal Akman, Vanessa Schwarz
+- [MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875) · @Fahad Deshmukh, Lucy Weggler
+- [Rethinking Abstraction in AI](https://arxiv.org/abs/2612.37879) · @Filip Ilievski, Zeynep G. Saribatur, Claus-Christian Carbon, Robert L. Goldstone, Pascal Hitzler
+- [From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882) · @Mohammadreza Armandpour, Songfang Han, Iman Mirzadeh, Fartash Faghri, Keivan Alizadeh, Parshin Shojaee, Mohammad Hossein Sekhavat, David Harrison, Duc N. M Hoang, Minsik Cho, Mehrdad Farajtabar
+- [Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override](https://arxiv.org/abs/2612.37899) · @Edward Y. Chang, Ethan Y. Chang
+- [Reveal Policies in Diffusion Language Models](https://arxiv.org/abs/2612.37904) · @Xingzi Xu, Karim Bouyarmane
+- [SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911) · @Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz
+- [From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture](https://arxiv.org/abs/2612.37956) · @Serhii Zabolotnii
+- [Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982) · @Bofeng Cao, Ruqi Yang, Jiatong Yan, Li Lucy, Shixiao Liang, Haotian Ma
+- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007) · @Ahmed Elmokashfi, Stefano Costanzo
 
 ## Discussion
 
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · @notfried · 1427 pts · 2722 karma · trusted
-- [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) · @xnx · 354 pts · 30145 karma
+- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) · @gmays · 230 pts · 52068 karma
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-23T06:26:39+00:00 · Lodestar_
+_Generated 2026-12-24T06:26:23+00:00 · Lodestar_
