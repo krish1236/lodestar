@@ -1,15 +1,13 @@
-# Daily Digest — 2026-12-26
+# Daily Digest — 2026-12-27
 
 ## Highlights
 
-- [Inference Cooperative](https://docs.inference.coop/) · @ntnsndr · 334 pts · 691 karma
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · @enraged_camel · 304 pts · 18761 karma
+- [langchain-ai/langchain langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) · @github-actions[bot] · ★151227 · trusted
 
-## Discussion
+## Releases
 
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · @enraged_camel · 304 pts · 18761 karma
-- [Inference Cooperative](https://docs.inference.coop/) · @ntnsndr · 334 pts · 691 karma
+- [langchain-ai/langchain langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) · @github-actions[bot] · ★151227 · trusted
 
 ---
 _Coverage: github 10 · hackernews 10_
-_Generated 2026-12-26T06:24:31+00:00 · Lodestar_
+_Generated 2026-12-27T06:24:44+00:00 · Lodestar_

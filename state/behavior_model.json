@@ -1,11 +1,11 @@
 {
   "by_source": {
     "arxiv": 1166,
-    "github": 343,
+    "github": 344,
     "hackernews": 275
   },
-  "last_run_id": "2026-12-26",
-  "runs": 165,
+  "last_run_id": "2026-12-27",
+  "runs": 166,
   "topics": {
     "agent": {
       "disliked": 0,
@@ -136,7 +136,7 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 209,
+      "shown": 210,
       "weight": 0.5
     },
     "langgraph": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }

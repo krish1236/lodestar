@@ -1947,3 +1947,5 @@
 {"external_id": "51050669", "rank_score": 0.6151687932681447, "run_id": "2026-12-26", "source": "hackernews", "topics": ["inference"], "ts": "2026-12-26T06:24:31+00:00", "type": "item_shown", "url": "https://docs.inference.coop/"}
 {"external_id": "51053188", "rank_score": 0.65, "run_id": "2026-12-26", "source": "hackernews", "topics": ["anthropic"], "ts": "2026-12-26T06:24:31+00:00", "type": "item_shown", "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"}
 {"errors": 0, "fetched": 20, "run_id": "2026-12-26", "surfaced": 2, "ts": "2026-12-26T06:24:31+00:00", "type": "run_completed"}
+{"external_id": "langchain-ai/langchain@langchain-core==1.9.7", "rank_score": 0.9, "run_id": "2026-12-27", "source": "github", "topics": ["langchain"], "ts": "2026-12-27T06:24:44+00:00", "type": "item_shown", "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"}
+{"errors": 0, "fetched": 20, "run_id": "2026-12-27", "surfaced": 1, "ts": "2026-12-27T06:24:44+00:00", "type": "run_completed"}
