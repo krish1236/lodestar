@@ -1809,3 +1809,8 @@ https://docs.inference.coop
 https://twitter.com/_sholtodouglas/status/2136543791209455758
 https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7
 https://twitter.com/addyosmani/status/2137276318526148657
+https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1
+https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8
+https://de-claude.net
+https://github.com/LayoutXML/Umber-Finch-check
+https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude

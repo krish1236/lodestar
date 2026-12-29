@@ -1,11 +1,11 @@
 {
   "by_source": {
     "arxiv": 1166,
-    "github": 344,
-    "hackernews": 276
+    "github": 346,
+    "hackernews": 279
   },
-  "last_run_id": "2026-12-28",
-  "runs": 167,
+  "last_run_id": "2026-12-29",
+  "runs": 168,
   "topics": {
     "agent": {
       "disliked": 0,
@@ -58,7 +58,7 @@
     "claude": {
       "disliked": 0,
       "liked": 0,
-      "shown": 117,
+      "shown": 120,
       "weight": 0.5
     },
     "context window": {
@@ -136,13 +136,13 @@
     "langchain": {
       "disliked": 0,
       "liked": 0,
-      "shown": 210,
+      "shown": 212,
       "weight": 0.5
     },
     "langgraph": {
       "disliked": 0,
       "liked": 0,
-      "shown": 84,
+      "shown": 85,
       "weight": 0.5
     },
     "language model": {
@@ -266,5 +266,5 @@
       "weight": 0.5
     }
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
