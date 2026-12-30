@@ -1814,3 +1814,17 @@ https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8
 https://de-claude.net
 https://github.com/LayoutXML/Umber-Finch-check
 https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+https://arxiv.org/abs/2612.45468
+https://arxiv.org/abs/2612.45484
+https://arxiv.org/abs/2612.45506
+https://arxiv.org/abs/2612.45553
+https://arxiv.org/abs/2612.45556
+https://arxiv.org/abs/2612.45560
+https://arxiv.org/abs/2612.45601
+https://arxiv.org/abs/2612.45611
+https://arxiv.org/abs/2612.45685
+https://arxiv.org/abs/2612.45692
+https://arxiv.org/abs/2612.45710
+https://arxiv.org/abs/2612.45723
+https://github.com/simeronAI/marlin
+https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch

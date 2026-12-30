@@ -1,24 +1,33 @@
-# Daily Digest — 2026-12-29
+# Daily Digest — 2026-12-30
 
 ## Highlights
 
-- [langchain-ai/langgraph langgraph-checkpoint-postgres==3.3.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) · @github-actions[bot] · ★46938 · trusted
-- [langchain-ai/langchain langchain-core==1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) · @github-actions[bot] · ★151315 · trusted
-- [Time to DeClaude](https://de-claude.net/) · @hdjY28 · 1518 pts · 1025 karma
-- [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) · @prototo3 · 857 pts · 335 karma
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · @matthieu_bl · 331 pts · 2720 karma
+- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468) · @Gilles Dejaegere
+- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484) · @Yue Zhang, Nhan Nguyen, Radhika Bhargava
+- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506) · @Ankur Tomar
+- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) · @Nelson Atangana
+- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) · @Guangrui Xie
 
-## Releases
+## Papers
 
-- [langchain-ai/langgraph langgraph-checkpoint-postgres==3.3.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) · @github-actions[bot] · ★46938 · trusted
-- [langchain-ai/langchain langchain-core==1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) · @github-actions[bot] · ★151315 · trusted
+- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468) · @Gilles Dejaegere
+- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484) · @Yue Zhang, Nhan Nguyen, Radhika Bhargava
+- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506) · @Ankur Tomar
+- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) · @Nelson Atangana
+- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) · @Guangrui Xie
+- [From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560) · @Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui Song, Hengrui Cai, Wei Zhang, Di Zeng, Vincent Gao
+- [Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601) · @Helya Hosseini, Sanjali Yadav, Bahar Asgari
+- [Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611) · @You-Liang Huang, Yi Pan, Cheng Tan, Yigong Hu
+- [The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels](https://arxiv.org/abs/2612.45685) · @Vasileios Sevetlidis, Vasileios Arampatzakis, George Pavlidis
+- [RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692) · @Alejandro J. Mercado, Alessio Lomuscio
+- [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) · @Md. Najib Hasan, Mst. Jannatun Ferdous Rain, Nazmul Siddique
+- [Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange](https://arxiv.org/abs/2612.45723) · @Nahom Birhan, Nanzi Yang, Daniel Takabi
 
 ## Discussion
 
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · @matthieu_bl · 331 pts · 2720 karma
-- [Time to DeClaude](https://de-claude.net/) · @hdjY28 · 1518 pts · 1025 karma
-- [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) · @prototo3 · 857 pts · 335 karma
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) · @CostasSarantino · 495 pts · 276 karma
+- [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) · @freelaptops · 255 pts · 174 karma
 
 ---
-_Coverage: github 10 · hackernews 10_
-_Generated 2026-12-29T06:26:43+00:00 · Lodestar_
+_Coverage: arxiv 15 · github 10 · hackernews 10_
+_Generated 2026-12-30T06:26:58+00:00 · Lodestar_
