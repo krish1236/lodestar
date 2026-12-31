@@ -1,33 +1,38 @@
-# Daily Digest — 2026-12-30
+# Daily Digest — 2026-12-31
 
 ## Highlights
 
-- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468) · @Gilles Dejaegere
-- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484) · @Yue Zhang, Nhan Nguyen, Radhika Bhargava
-- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506) · @Ankur Tomar
-- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) · @Nelson Atangana
-- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) · @Guangrui Xie
+- [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) · @Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, Nicola Marzari
+- [Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making](https://arxiv.org/abs/2612.47203) · @Song-Ju Kim
+- [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207) · @Shiyao Xie (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Ao Jiao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Zhengli Xu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lijuan Hu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Anran Jia (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Shuai Zhen (Ant Group Co. Ltd., Beijing, China), Chunxiao Guo (Ant Group Co. Ltd., Beijing, China), Qianrui Fan (Ant Group Co. Ltd., Beijing, China), Sangyu Li (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lihong Liu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Jian Du (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Xiangyu Zhao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;)
+- [Machine Studying](https://arxiv.org/abs/2612.47254) · @Jacob Xiaochen Li, Rick Battle, Omar Khattab
+- [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265) · @Firas Laakom, Li Nanbo, Piotr Pi\k{e}kos, Yimeng Chen, Yifan Xu, Mateusz Ostaszewski, Wenyi Wang, J\"{u}rgen Schmidhuber
 
 ## Papers
 
-- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468) · @Gilles Dejaegere
-- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484) · @Yue Zhang, Nhan Nguyen, Radhika Bhargava
-- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506) · @Ankur Tomar
-- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) · @Nelson Atangana
-- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) · @Guangrui Xie
-- [From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560) · @Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui Song, Hengrui Cai, Wei Zhang, Di Zeng, Vincent Gao
-- [Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601) · @Helya Hosseini, Sanjali Yadav, Bahar Asgari
-- [Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611) · @You-Liang Huang, Yi Pan, Cheng Tan, Yigong Hu
-- [The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels](https://arxiv.org/abs/2612.45685) · @Vasileios Sevetlidis, Vasileios Arampatzakis, George Pavlidis
-- [RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692) · @Alejandro J. Mercado, Alessio Lomuscio
-- [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) · @Md. Najib Hasan, Mst. Jannatun Ferdous Rain, Nazmul Siddique
-- [Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange](https://arxiv.org/abs/2612.45723) · @Nahom Birhan, Nanzi Yang, Daniel Takabi
+- [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) · @Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, Nicola Marzari
+- [Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making](https://arxiv.org/abs/2612.47203) · @Song-Ju Kim
+- [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207) · @Shiyao Xie (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Ao Jiao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Zhengli Xu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lijuan Hu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Anran Jia (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Shuai Zhen (Ant Group Co. Ltd., Beijing, China), Chunxiao Guo (Ant Group Co. Ltd., Beijing, China), Qianrui Fan (Ant Group Co. Ltd., Beijing, China), Sangyu Li (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lihong Liu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Jian Du (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Xiangyu Zhao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;)
+- [Machine Studying](https://arxiv.org/abs/2612.47254) · @Jacob Xiaochen Li, Rick Battle, Omar Khattab
+- [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265) · @Firas Laakom, Li Nanbo, Piotr Pi\k{e}kos, Yimeng Chen, Yifan Xu, Mateusz Ostaszewski, Wenyi Wang, J\"{u}rgen Schmidhuber
+- [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) · @Puyu Wang, Yishun Lu, Hang Dong, Donna Kurtz, David De Roure
+- [CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348) · @Yuen Chen, Hari Sundaram, Han Zhao
+- [QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351) · @Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Ghosn, Mahdi Chehimi, Ammar Mohanna
+- [Attention Residuals Work Better with Whole Transformer Blocks](https://arxiv.org/abs/2612.47402) · @Yucheng Yuan, Yi Du, Shuying Cao, Yuanbo Pang, Haotian Yuan, Yuanyuan Tan, Peilin Cai, Zhihao Dou, Jing Dong, Wang Bill Zhu, Jieyu Zhao, Yue Zhao, Defu Cao
+- [Unveil: Detecting Disguised Refusal Removal in Language Models](https://arxiv.org/abs/2612.47488) · @Paul Trust
+- [An engine that derives its own scientific questions](https://arxiv.org/abs/2612.47516) · @Vladimir A. Baulin
+- [TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526) · @Wanqi Yang, Xia Chen, Mei Xie, Yutao Bai, Qilong Huang, Junqi Chen, Andr\'e Borrmann, Shiwei Liu
+
+## Releases
+
+- [openai/openai-python v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) · @openai-sdks[bot] · ★32480 · trusted
 
 ## Discussion
 
-- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) · @CostasSarantino · 495 pts · 276 karma
-- [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) · @freelaptops · 255 pts · 174 karma
+- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) · @devy · 385 pts · 11551 karma
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) · @jonathanhuang · 910 pts · 316 karma
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) · @idempotent_ · 482 pts · 274 karma
 
 ---
 _Coverage: arxiv 15 · github 10 · hackernews 10_
-_Generated 2026-12-30T06:26:58+00:00 · Lodestar_
+_Generated 2026-12-31T06:27:47+00:00 · Lodestar_
