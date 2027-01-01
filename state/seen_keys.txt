@@ -1844,3 +1844,17 @@ https://github.com/openai/openai-python/releases/tag/v3.77.0
 https://www.jonathanlhuang.com/llms
 https://github.com/xraymemory/shrooms.md
 https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another
+https://arxiv.org/abs/2612.49216
+https://arxiv.org/abs/2612.49247
+https://arxiv.org/abs/2612.49257
+https://arxiv.org/abs/2612.49295
+https://arxiv.org/abs/2612.49305
+https://arxiv.org/abs/2612.49306
+https://arxiv.org/abs/2612.49335
+https://arxiv.org/abs/2612.49351
+https://arxiv.org/abs/2612.49353
+https://arxiv.org/abs/2612.49363
+https://arxiv.org/abs/2612.49391
+https://arxiv.org/abs/2612.49404
+https://github.com/DavidBellamy/claude-sift-beacon-evidence
+https://dr-knz.net/ha
