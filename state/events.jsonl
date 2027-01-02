@@ -2004,3 +2004,7 @@
 {"external_id": "51134890", "rank_score": 0.6437200988033378, "run_id": "2027-01-01", "source": "hackernews", "topics": ["claude"], "ts": "2027-01-01T06:27:32+00:00", "type": "item_shown", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"}
 {"external_id": "51133521", "rank_score": 0.622053096994648, "run_id": "2027-01-01", "source": "hackernews", "topics": ["assistant"], "ts": "2027-01-01T06:27:32+00:00", "type": "item_shown", "url": "https://dr-knz.net/ha/"}
 {"errors": 4, "fetched": 31, "run_id": "2027-01-01", "surfaced": 14, "ts": "2027-01-01T06:27:32+00:00", "type": "run_completed"}
+{"external_id": "oai:arXiv.org:2612.49412v1", "rank_score": 0.5, "run_id": "2027-01-02", "source": "arxiv", "topics": ["agent", "llm", "language model"], "ts": "2027-01-02T06:23:54+00:00", "type": "item_shown", "url": "https://arxiv.org/abs/2612.49412"}
+{"external_id": "oai:arXiv.org:2612.49421v1", "rank_score": 0.5, "run_id": "2027-01-02", "source": "arxiv", "topics": ["agent", "multi-agent"], "ts": "2027-01-02T06:23:54+00:00", "type": "item_shown", "url": "https://arxiv.org/abs/2612.49421"}
+{"external_id": "51148557", "rank_score": 0.6283774925275076, "run_id": "2027-01-02", "source": "hackernews", "topics": ["claude"], "ts": "2027-01-02T06:23:54+00:00", "type": "item_shown", "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"}
+{"errors": 0, "fetched": 35, "run_id": "2027-01-02", "surfaced": 3, "ts": "2027-01-02T06:23:54+00:00", "type": "run_completed"}

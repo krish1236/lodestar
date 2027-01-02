@@ -1858,3 +1858,6 @@ https://arxiv.org/abs/2612.49391
 https://arxiv.org/abs/2612.49404
 https://github.com/DavidBellamy/claude-sift-beacon-evidence
 https://dr-knz.net/ha
+https://arxiv.org/abs/2612.49412
+https://arxiv.org/abs/2612.49421
+https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
